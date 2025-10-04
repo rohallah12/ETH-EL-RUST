@@ -3,6 +3,7 @@
 
 use serde::{Deserialize, Serialize}; // Import serialization traits
 use std::collections::HashMap; // Import HashMap for storing key-value pairs
+use alloy::primitives::{Address, B256, U256};
 
 /// Account represents an Ethereum account (address + balance + nonce)
 /// This is similar to a bank account but for blockchain
@@ -10,11 +11,11 @@ use std::collections::HashMap; // Import HashMap for storing key-value pairs
 pub struct Account {
     // The unique address of the account (like a bank account number)
     // In Ethereum, this is a 20-byte address (40 hex characters)
-    pub address: String,
+    pub address: Address,
 
     // The balance of Ether (ETH) in the account
     // We use a string to avoid precision issues with floating point numbers
-    pub balance: String,
+    pub balance: U256,
 
     // Nonce: A counter that prevents replay attacks
     // Each transaction must have a nonce one higher than the previous transaction

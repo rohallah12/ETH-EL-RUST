@@ -12,3 +12,7 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 # Error handling utilities - makes error handling more convenient
 anyhow = "1.0"
+alloy = { version = "1", features = ["full"] }   # Address/B256/U256, keccak256, etc.
+alloy-rlp = "0.3"                                # RLP (derive macros available)
+tiny-keccak = "2"                                 # Keccak-256 (if you prefer direct use)
+eth_trie = "0.6"                                  # Ethereum MPT in Rust (hexary MPT)
